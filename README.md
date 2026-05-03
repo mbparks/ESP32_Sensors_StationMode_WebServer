@@ -169,4 +169,4 @@ For real measurements, wire up an external sensor (DS18B20, MLX90614, A1302, etc
 
 ## License
 
-MIT — do whatever you like, no warranty.
+GPL-3.0 license — do whatever you like, no warranty.
